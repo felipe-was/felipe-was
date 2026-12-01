@@ -21,7 +21,7 @@
 
 I'm a second-year Systems Engineering student who likes building things that actually work and learning by doing. My main focus right now is directing AI coding agents (Claude Code, Codex) to build functional web applications and integrate external APIs, while strengthening my core fundamentals in object-oriented programming, data structures, and algorithms through my degree.
 
-I studied entirely in French through the AEFE network, which makes me trilingual and comfortable working across languages and cultures.
+I studied entirely in French through the AEFE network, which makes me trilingual and comfortable working across languages.
 
 - 🎓 Studying Systems Engineering at Universidad ORT Uruguay (2nd year)
 - 🤖 Building web apps by orchestrating AI agents + integrating APIs
