@@ -48,4 +48,3 @@ I studied entirely in French through the AEFE network, which makes me trilingual
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 ![Visual Studio](https://img.shields.io/badge/Visual%20Studio-5C2D91?style=flat-square&logo=visualstudio&logoColor=white)
 
-<sub>Proficiency varies: strongest in Java,
